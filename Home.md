@@ -17,3 +17,6 @@
 - [ ] Find the illusive cell 47 that BirdSarah mentioned
 - [ ] Other code review stuff they mentioned, too lazy to keep writing
 
+----
+#### Presentation checklist:
+- [ ] To be determined
