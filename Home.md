@@ -12,9 +12,9 @@
 
 - [x] Clean up duplicated code and narration
 - [ ] Tidy up import statements into one cell
-- [ ] Add more info about samples used - we both use different samples to each other, we should have an agreed upon set
+- [ ] Add more info about samples used - we both use different samples to each other, we should have an agreed upon set //Make this sample.parquet for ease of use for Mozfest
 - [ ] Making sure this code runs on our respective computers and giving installation advice to folks
-- [ ] Find the illusive cell 47 that BirdSarah mentioned
+- [x] Find the illusive cell 47 that BirdSarah mentioned
 - [ ] Other code review stuff they mentioned, too lazy to keep writing
 
 ----
